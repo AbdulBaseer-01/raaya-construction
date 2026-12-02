@@ -418,13 +418,13 @@ export default function Hero() {
           <div className="mt-4 flex flex-wrap gap-2 max-lg:grid max-lg:w-fit max-lg:grid-cols-1 [@media(orientation:portrait)_and_(max-height:620px)]:mt-2 max-lg:landscape:mt-3 lg:mt-4">
             <Link
               href={QUOTE_ANCHOR}
-              className="inline-flex min-h-10 items-center max-lg:justify-center border border-[#886c46] px-4 bg-[#886c46]  text-[0.58rem] uppercase tracking-[0.2em] text-white transition-colors hover:bg-transparent hover:text-[#886c46] max-lg:landscape:min-h-8 max-lg:landscape:px-3 max-lg:landscape:text-[0.52rem] [@media(orientation:portrait)_and_(max-height:620px)]:min-h-8 [@media(orientation:portrait)_and_(max-height:620px)]:px-3 [@media(orientation:portrait)_and_(max-height:620px)]:text-[0.52rem]"
+              className="sm:inline-flex hidden min-h-10 items-center max-lg:justify-center border border-[#886c46] px-4 bg-[#886c46]  text-[0.58rem] uppercase tracking-[0.2em] text-white transition-colors hover:bg-transparent hover:text-[#886c46] max-lg:landscape:min-h-8 max-lg:landscape:px-3 max-lg:landscape:text-[0.52rem] [@media(orientation:portrait)_and_(max-height:620px)]:min-h-8 [@media(orientation:portrait)_and_(max-height:620px)]:px-3 [@media(orientation:portrait)_and_(max-height:620px)]:text-[0.52rem]"
             >
               Get a quote
             </Link>
             <a
               href={CONTACT.sales.href}
-              className="inline-flex min-h-10 items-center max-lg:justify-center border border-black/25 px-4 text-[0.58rem] uppercase tracking-[0.2em] text-black transition-colors hover:border-[#886c46] hover:text-[#886c46] max-lg:landscape:min-h-8 max-lg:landscape:px-3 max-lg:landscape:text-[0.52rem] [@media(orientation:portrait)_and_(max-height:620px)]:min-h-8 [@media(orientation:portrait)_and_(max-height:620px)]:px-3 [@media(orientation:portrait)_and_(max-height:620px)]:text-[0.52rem]"
+              className="sm:inline-flex hidden min-h-10 items-center max-lg:justify-center border border-black/25 px-4 text-[0.58rem] uppercase tracking-[0.2em] text-black transition-colors hover:border-[#886c46] hover:text-[#886c46] max-lg:landscape:min-h-8 max-lg:landscape:px-3 max-lg:landscape:text-[0.52rem] [@media(orientation:portrait)_and_(max-height:620px)]:min-h-8 [@media(orientation:portrait)_and_(max-height:620px)]:px-3 [@media(orientation:portrait)_and_(max-height:620px)]:text-[0.52rem]"
             >
               Call {CONTACT.sales.label}
             </a>
