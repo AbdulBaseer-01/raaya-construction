@@ -1,0 +1,146 @@
+[     729ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[     879ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1078ms] [WARNING] Image with src "/black-logo.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1102ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1285ms] [LOG] [Fast Refresh] done in 310ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1602ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1604ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1644ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1652ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1662ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1691ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1691ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1699ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1791ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1792ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1801ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1804ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1809ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1836ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1837ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1842ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    2078ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    2169ms] [LOG] [Fast Refresh] done in 193ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    2430ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    2513ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    2514ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    2522ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    2574ms] [WARNING] Image with src "/black-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio. @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    2988ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    3051ms] [LOG] [Fast Refresh] done in 164ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4622ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4641ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4692ms] [WARNING] Image with src "/black-logo.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4855ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4855ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4861ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4868ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4877ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4896ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4897ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4903ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4908ms] [WARNING] Image with src "/black-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio. @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4957ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4957ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4964ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4967ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4972ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4992ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4993ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    4998ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    5201ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    5202ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    5207ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    5435ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    5593ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    5625ms] [LOG] [Fast Refresh] done in 137ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   11618ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   11620ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   11627ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12429ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12456ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12486ms] [WARNING] Image with src "/black-logo.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12619ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12620ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12626ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12630ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12637ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12651ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12652ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12656ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12660ms] [WARNING] Image with src "/black-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio. @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12700ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12700ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12704ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12706ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12712ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12733ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12733ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12737ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   12749ms] [ERROR] Permissions policy violation: compute-pressure is not allowed in this document. @ https://www.youtube-nocookie.com/s/player/e7620c75/player_embed.vflset/en_US/base.js:4663
+[   13004ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   13005ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   13016ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   13087ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[   18941ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   18941ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   18944ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   19938ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   19961ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   19999ms] [WARNING] Image with src "/black-logo.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20149ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20150ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20155ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20157ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20165ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20183ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20184ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20187ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20191ms] [WARNING] Image with src "/black-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio. @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20233ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20233ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20238ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20241ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20247ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20267ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20268ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20271ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20395ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20396ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   20401ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   21418ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[   33357ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   33358ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   33362ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34531ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34553ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34667ms] [WARNING] Image with src "/black-logo.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34924ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34925ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34934ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34937ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34945ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34968ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34969ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34974ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   34985ms] [WARNING] Image with src "/black-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio. @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35035ms] [WARNING] GSAP target .detail-image-3 not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35035ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35039ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35042ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35051ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35086ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35087ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35092ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35127ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35128ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35135ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35284ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[   35651ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   35707ms] [LOG] [Fast Refresh] done in 169ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   39463ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777

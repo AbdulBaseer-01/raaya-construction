@@ -1,0 +1,197 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "PrefabMarket home" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e10]: PrefabMarket
+      - search "Search listings" [ref=f1e11]:
+        - searchbox "Search listings" [ref=f1e17]
+        - generic [ref=f1e19]:
+          - generic [ref=f1e20]: Category
+          - combobox "Category" [ref=f1e21] [cursor=pointer]:
+            - option "All categories" [selected]
+            - option "Prefab homes"
+            - option "Portable cabins"
+            - option "Modular offices"
+            - option "Industrial"
+            - option "Container homes"
+            - option "Site accommodation"
+            - option "Security cabins"
+            - option "Warehouses"
+        - button "Search" [ref=f1e22] [cursor=pointer]
+      - generic [ref=f1e27]:
+        - 'button "Location: All of Saudi Arabia" [ref=f1e29]':
+          - generic [ref=f1e33]: Saudi Arabia
+        - 'button "Language: English" [ref=f1e37]':
+          - generic [ref=f1e41]: EN
+        - link [ref=f1e45] [cursor=pointer]:
+          - /url: /sign-in
+        - link "Sell your unit" [ref=f1e49] [cursor=pointer]:
+          - /url: /sell
+  - navigation "Categories" [ref=f1e51]:
+    - generic [ref=f1e52]:
+      - list [ref=f1e53]:
+        - listitem [ref=f1e54]:
+          - link "All categories" [ref=f1e55] [cursor=pointer]:
+            - /url: /listings
+        - listitem [ref=f1e56]:
+          - link "Prefab homes" [ref=f1e57] [cursor=pointer]:
+            - /url: /listings?category=prefabricated-homes
+        - listitem [ref=f1e58]:
+          - link "Portable cabins" [ref=f1e59] [cursor=pointer]:
+            - /url: /listings?category=portable-cabins
+        - listitem [ref=f1e60]:
+          - link "Modular offices" [ref=f1e61] [cursor=pointer]:
+            - /url: /listings?category=modular-offices
+        - listitem [ref=f1e62]:
+          - link "Industrial" [ref=f1e63] [cursor=pointer]:
+            - /url: /listings?category=industrial-structures
+        - listitem [ref=f1e64]:
+          - link "Container homes" [ref=f1e65] [cursor=pointer]:
+            - /url: /listings?category=container-homes
+        - listitem [ref=f1e66]:
+          - link "Site accommodation" [ref=f1e67] [cursor=pointer]:
+            - /url: /listings?category=site-accommodation
+        - listitem [ref=f1e68]:
+          - link "Security cabins" [ref=f1e69] [cursor=pointer]:
+            - /url: /listings?category=security-cabins
+        - listitem [ref=f1e70]:
+          - link "Warehouses" [ref=f1e71] [cursor=pointer]:
+            - /url: /listings?category=prefabricated-warehouses
+        - listitem [ref=f1e72]:
+          - link "Recently added" [ref=f1e73] [cursor=pointer]:
+            - /url: /listings?sort=newest
+      - link "Post a requirement" [ref=f1e74] [cursor=pointer]:
+        - /url: /requirements/new
+  - main [ref=f1e75]:
+    - heading "Prefab buildings and containers for sale in Saudi Arabia" [level=1] [ref=f1e76]
+    - generic [ref=f1e77]:
+      - region "Browse by category" [ref=f1e78]:
+        - generic [ref=f1e79]:
+          - heading "Browse by category" [level=2] [ref=f1e80]
+          - link "See all listings" [ref=f1e81] [cursor=pointer]:
+            - /url: /listings
+        - list [ref=f1e84]:
+          - listitem [ref=f1e85]:
+            - link "Row of prefabricated houses Prefabricated homes 0 listings" [ref=f1e86] [cursor=pointer]:
+              - /url: /listings?category=prefabricated-homes
+              - img "Row of prefabricated houses" [ref=f1e88]
+              - generic [ref=f1e89]: Prefabricated homes
+              - generic [ref=f1e93]: 0 listings
+          - listitem [ref=f1e94]:
+            - link "Portable site cabin Portable cabins 0 listings" [ref=f1e95] [cursor=pointer]:
+              - /url: /listings?category=portable-cabins
+              - img "Portable site cabin" [ref=f1e97]
+              - generic [ref=f1e98]: Portable cabins
+              - generic [ref=f1e102]: 0 listings
+          - listitem [ref=f1e103]:
+            - link "Two-storey modular office building Modular offices 0 listings" [ref=f1e104] [cursor=pointer]:
+              - /url: /listings?category=modular-offices
+              - img "Two-storey modular office building" [ref=f1e106]
+              - generic [ref=f1e107]: Modular offices
+              - generic [ref=f1e111]: 0 listings
+          - listitem [ref=f1e112]:
+            - link "Steel industrial structure (photo coming soon) Industrial structures 0 listings" [ref=f1e113] [cursor=pointer]:
+              - /url: /listings?category=industrial-structures
+              - img "Steel industrial structure (photo coming soon)" [ref=f1e115]
+              - generic [ref=f1e118]: Industrial structures
+              - generic [ref=f1e122]: 0 listings
+          - listitem [ref=f1e123]:
+            - link "Stacked shipping containers Container homes 0 listings" [ref=f1e124] [cursor=pointer]:
+              - /url: /listings?category=container-homes
+              - img "Stacked shipping containers" [ref=f1e126]
+              - generic [ref=f1e127]: Container homes
+              - generic [ref=f1e131]: 0 listings
+          - listitem [ref=f1e132]:
+            - link "Modular site accommodation units Site accommodation 0 listings" [ref=f1e133] [cursor=pointer]:
+              - /url: /listings?category=site-accommodation
+              - img "Modular site accommodation units" [ref=f1e135]
+              - generic [ref=f1e136]: Site accommodation
+              - generic [ref=f1e140]: 0 listings
+          - listitem [ref=f1e141]:
+            - link "Portable security guard cabin Security cabins 0 listings" [ref=f1e142] [cursor=pointer]:
+              - /url: /listings?category=security-cabins
+              - img "Portable security guard cabin" [ref=f1e144]
+              - generic [ref=f1e145]: Security cabins
+              - generic [ref=f1e149]: 0 listings
+          - listitem [ref=f1e150]:
+            - link "Prefabricated steel warehouse (photo coming soon) Prefabricated warehouses 0 listings" [ref=f1e151] [cursor=pointer]:
+              - /url: /listings?category=prefabricated-warehouses
+              - img "Prefabricated steel warehouse (photo coming soon)" [ref=f1e153]
+              - generic [ref=f1e157]: Prefabricated warehouses
+              - generic [ref=f1e161]: 0 listings
+      - generic [ref=f1e163]:
+        - paragraph [ref=f1e164]: The marketplace database isn't connected yet
+        - paragraph [ref=f1e165]:
+          - text: Add the environment variables from
+          - code [ref=f1e166]: .env.example
+          - text: and restart the server. See the README for setup steps.
+    - region "Selling a container or a site cabin?" [ref=f1e167]:
+      - generic [ref=f1e168]:
+        - generic [ref=f1e169]:
+          - heading "Selling a container or a site cabin?" [level=2] [ref=f1e170]
+          - paragraph [ref=f1e171]: Add photos, the price and the city it stands in. Buyers across Saudi Arabia find it in the listings.
+        - link "Sell your unit" [ref=f1e172] [cursor=pointer]:
+          - /url: /sell
+  - contentinfo [ref=f1e173]:
+    - generic [ref=f1e174]:
+      - generic [ref=f1e175]:
+        - generic [ref=f1e176]:
+          - link "PrefabMarket home" [ref=f1e177] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f1e183]: PrefabMarket
+          - paragraph [ref=f1e184]: Containers, cabins and modular buildings, bought and sold across Saudi Arabia.
+        - navigation "Footer" [ref=f1e185]:
+          - generic [ref=f1e186]:
+            - heading "Browse" [level=2] [ref=f1e187]
+            - list [ref=f1e188]:
+              - listitem [ref=f1e189]:
+                - link "All listings" [ref=f1e190] [cursor=pointer]:
+                  - /url: /listings
+              - listitem [ref=f1e191]:
+                - link "Prefabricated homes" [ref=f1e192] [cursor=pointer]:
+                  - /url: /listings?category=prefabricated-homes
+              - listitem [ref=f1e193]:
+                - link "Portable cabins" [ref=f1e194] [cursor=pointer]:
+                  - /url: /listings?category=portable-cabins
+              - listitem [ref=f1e195]:
+                - link "Modular offices" [ref=f1e196] [cursor=pointer]:
+                  - /url: /listings?category=modular-offices
+              - listitem [ref=f1e197]:
+                - link "Industrial structures" [ref=f1e198] [cursor=pointer]:
+                  - /url: /listings?category=industrial-structures
+              - listitem [ref=f1e199]:
+                - link "Container homes" [ref=f1e200] [cursor=pointer]:
+                  - /url: /listings?category=container-homes
+              - listitem [ref=f1e201]:
+                - link "Site accommodation" [ref=f1e202] [cursor=pointer]:
+                  - /url: /listings?category=site-accommodation
+              - listitem [ref=f1e203]:
+                - link "Security cabins" [ref=f1e204] [cursor=pointer]:
+                  - /url: /listings?category=security-cabins
+              - listitem [ref=f1e205]:
+                - link "Prefabricated warehouses" [ref=f1e206] [cursor=pointer]:
+                  - /url: /listings?category=prefabricated-warehouses
+          - generic [ref=f1e207]:
+            - heading "Selling" [level=2] [ref=f1e208]
+            - list [ref=f1e209]:
+              - listitem [ref=f1e210]:
+                - link "Sell your unit" [ref=f1e211] [cursor=pointer]:
+                  - /url: /sell
+              - listitem [ref=f1e212]:
+                - link "Post a requirement" [ref=f1e213] [cursor=pointer]:
+                  - /url: /requirements/new
+          - generic [ref=f1e214]:
+            - heading "Your account" [level=2] [ref=f1e215]
+            - list [ref=f1e216]:
+              - listitem [ref=f1e217]:
+                - link "Sign in" [ref=f1e218] [cursor=pointer]:
+                  - /url: /account
+              - listitem [ref=f1e219]:
+                - link "Saved listings" [ref=f1e220] [cursor=pointer]:
+                  - /url: /account/saved
+      - generic [ref=f1e221]:
+        - paragraph [ref=f1e222]: © 2026 PrefabMarket
+        - group [ref=f1e223]:
+          - 'generic "Photographs from Wikimedia Commons: credits" [ref=f1e224] [cursor=pointer]'
+  - button "Open Next.js Dev Tools" [ref=f1e230] [cursor=pointer]

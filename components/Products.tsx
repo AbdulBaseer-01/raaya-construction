@@ -2,45 +2,18 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import { QUOTE_ANCHOR } from '@/lib/siteFacts'
+import { productCategories, totalProductCount } from '@/lib/productCategories'
+import { hasLongWord, pad } from '@/components/site/primitives'
 
-const featuredProducts = [
-	{
-		name: 'Wooden Series',
-		slug: 'wooden-series',
-		image: '/products/woodenseries/aframe/a-frame-hero.webp',
-		features: ['A-Frame Cabin', 'Arc Pod', 'Wooden House'],
-	},
-	{
-		name: 'Portable Solutions',
-		slug: 'portable-solutions',
-		image: '/products/portable/porta-cabin/main.webp',
-		features: ['Porta Cabin', 'Farmhouse', 'Portable Office'],
-	},
-	{
-		name: 'Prefab Solutions',
-		slug: 'prefab-solutions',
-		image: '/products/prefab/structures/main.webp',
-		features: ['Site Offices', 'Prefab Houses', 'Prefab Cottages'],
-	},
-	{
-		name: 'Specialized Structures',
-		slug: 'specialized-structures',
-		image: '/products/special/clinic/main.webp',
-		features: ['Clinic Cabin', 'Restaurant Cabin', 'Electrical Room'],
-	},
-	{
-		name: 'Security Solutions',
-		slug: 'security-solutions',
-		image: '/products/security/security-cabin/security-cabin-ai.png',
-		features: ['Security Cabins', 'Toll Booths', 'ATM Cabins'],
-	},
-	{
-		name: 'PUF Insulated Cabins',
-		slug: 'puf-insulated-cabin',
-		image: '/products/puf/control/main.webp',
-		features: ['Control Rooms', 'Solar Control Rooms', 'Clean Rooms'],
-	},
-]
+/* Same eight categories (and products) as the menu, from lib/productCategories.ts. */
+const featuredProducts = productCategories.map((category) => ({
+	name: category.name,
+	slug: category.slug,
+	image: category.cover,
+	features: category.products.map((product) => product.name),
+}))
+
+const toWords = (n: number) => ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'][n] ?? String(n)
 
 export default function Products() {
 	return (
@@ -60,10 +33,10 @@ export default function Products() {
 					</div>
 					<div className="md:pb-2">
 						<p className="max-w-[23rem] text-[0.82rem] leading-[1.8] text-black/85">
-							Six collections, 35 products: from A-frame cabins and prefab homes to site offices and security cabins. Each one made to order and finished to your brief.
+							{toWords(productCategories.length)} collections, {totalProductCount} products: from container homes and A-frame cabins to site offices, security cabins and pre-engineered buildings. Each one made to order and finished to your brief.
 						</p>
 						<p className="mt-8 text-[0.58rem] uppercase tracking-[0.22em] text-black/75">
-							35 products / 06 categories
+							{totalProductCount} products / {pad(productCategories.length)} categories
 						</p>
 					</div>
 				</div>
@@ -92,7 +65,7 @@ export default function Products() {
 
 							<div className="p-6 sm:p-7 md:p-8">
 								<div className="mb-5 h-px w-12 bg-[#886c46] transition-all duration-500 group-hover:w-20" />
-								<h3 className="max-w-[23rem] text-[clamp(2rem,3.5vw,4rem)] uppercase leading-[0.82] tracking-[-0.035em]">
+								<h3 className={`max-w-[23rem] break-words uppercase leading-[0.82] tracking-[-0.035em] ${hasLongWord(product.name) ? 'text-[clamp(1.6rem,2.6vw,3rem)]' : 'text-[clamp(2rem,3.5vw,4rem)]'}`}>
 									{product.name}
 								</h3>
 								<p className="mt-6 max-w-[22rem] text-[0.62rem] uppercase tracking-[0.18em] text-black/55">

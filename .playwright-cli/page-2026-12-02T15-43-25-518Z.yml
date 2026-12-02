@@ -1,0 +1,898 @@
+- generic [active] [ref=f9e1]:
+  - generic [ref=f9e2]:
+    - banner [ref=f9e3]:
+      - generic [ref=f9e4]:
+        - link "Prefab Construction home" [ref=f9e5] [cursor=pointer]:
+          - /url: /
+          - img "Prefab Construction Company Logo" [ref=f9e6]
+        - generic [ref=f9e7]:
+          - link "Get a quote" [ref=f9e8] [cursor=pointer]:
+            - /url: "#contact"
+          - button "Open full-screen navigation" [ref=f9e9]:
+            - generic [ref=f9e10]: Menu
+    - generic [aria-hidden]:
+      - generic:
+        - generic:
+          - link:
+            - /url: /
+          - button: Close
+        - generic:
+          - generic:
+            - paragraph: Navigate / 01
+            - navigation:
+              - generic:
+                - link:
+                  - /url: /
+                  - text: Home
+              - generic:
+                - link:
+                  - /url: /products
+                  - text: Products
+              - generic:
+                - link:
+                  - /url: /features
+                  - text: Why Texo
+              - generic:
+                - link:
+                  - /url: /inspiration-gallery
+                  - text: Projects
+              - generic:
+                - link:
+                  - /url: /about-us
+                  - text: About Us
+              - generic:
+                - link:
+                  - /url: /blogs
+                  - text: Blogs
+              - generic:
+                - link:
+                  - /url: /career
+                  - text: Career
+              - generic:
+                - link:
+                  - /url: /contact-us
+                  - text: Contact
+          - generic:
+            - paragraph: Products / 02
+            - generic:
+              - generic:
+                - link:
+                  - /url: /products/homes
+                  - text: Homes
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /products/container-homes
+                      - text: Container Homes
+                  - listitem:
+                    - link:
+                      - /url: /products/prefab-farmhouses
+                      - text: Prefab Farmhouses
+              - generic:
+                - link:
+                  - /url: /products/offices
+                  - text: Offices
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /products/container-offices
+                      - text: Container Offices
+                  - listitem:
+                    - link:
+                      - /url: /products/prefab-site-offices
+                      - text: Prefab Site Offices
+                  - listitem:
+                    - link:
+                      - /url: /products/marketing-offices
+                      - text: Marketing Offices
+              - generic:
+                - link:
+                  - /url: /products/resorts-getaways
+                  - text: Resorts & Getaways
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /products/a-frame-homes
+                      - text: A-Frame Homes
+                  - listitem:
+                    - link:
+                      - /url: /products/arc-pods
+                      - text: Arc Pods
+                  - listitem:
+                    - link:
+                      - /url: /products/prefab-wooden-homes
+                      - text: Prefab Wooden Homes
+                  - listitem:
+                    - link:
+                      - /url: /products/smart-homes
+                      - text: Smart Homes
+              - generic:
+                - link:
+                  - /url: /products/worker-accommodation-site-welfare
+                  - text: Worker Accommodation & Site Welfare
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /products/labour-accommodation
+                      - text: Labour Accommodation
+                  - listitem:
+                    - link:
+                      - /url: /products/bunk-houses
+                      - text: Bunk Houses
+                  - listitem:
+                    - link:
+                      - /url: /products/toilet-cabins
+                      - text: Toilet Cabins
+              - generic:
+                - link:
+                  - /url: /products/security-gate-cabins
+                  - text: Security & Gate Cabins
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /products/security-cabins
+                      - text: Security Cabins
+                  - listitem:
+                    - link:
+                      - /url: /products/toll-booths
+                      - text: Toll Booths
+                  - listitem:
+                    - link:
+                      - /url: /products/atm-cabins
+                      - text: ATM Cabins
+              - generic:
+                - link:
+                  - /url: /products/clinics-schools-public-cabins
+                  - text: Clinics, Schools & Public Cabins
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /products/clinics-health-centres
+                      - text: Clinics & Health Centres
+                  - listitem:
+                    - link:
+                      - /url: /products/prefab-schools
+                      - text: Prefab Schools
+                  - listitem:
+                    - link:
+                      - /url: /products/restaurant-cabins
+                      - text: Restaurant Cabins
+                  - listitem:
+                    - link:
+                      - /url: /products/smoking-rooms
+                      - text: Smoking Rooms
+              - generic:
+                - link:
+                  - /url: /products/electrical-control-industrial-rooms
+                  - text: Electrical, Control & Industrial Rooms
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /products/electrical-rooms
+                      - text: Electrical Rooms
+                  - listitem:
+                    - link:
+                      - /url: /products/control-rooms
+                      - text: Control Rooms
+                  - listitem:
+                    - link:
+                      - /url: /products/solar-control-rooms
+                      - text: Solar Control Rooms
+              - generic:
+                - link:
+                  - /url: /products/pre-engineered-buildings
+                  - text: Pre-Engineered Buildings
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /products/pre-engineered-buildings
+                      - text: Pre-Engineered Buildings
+          - generic:
+            - generic:
+              - paragraph: Prefab / 01
+              - paragraph: Built for the next way of living.
+        - generic:
+          - generic: Manufacture / Deliver / Install
+          - generic:
+            - generic:
+              - text: or call
+              - link:
+                - /url: tel:+919000800665
+                - text: +91 90008 00665
+            - link:
+              - /url: "#contact"
+              - text: Get a quote
+    - generic [ref=f9e15]:
+      - generic [ref=f9e16]:
+        - generic [ref=f9e17]: Hyderabad / Since 2018
+        - generic [ref=f9e18]: Form / Function / Future
+        - generic [ref=f9e19]: Built with intent
+        - generic [ref=f9e20]: "01"
+        - heading "Premium Modular Buildings, Ready in weeks." [level=1] [ref=f9e22]:
+          - generic [ref=f9e23]: Premium Modular
+          - generic [ref=f9e24]: Buildings,
+          - emphasis [ref=f9e26]: Ready in weeks.
+        - generic [ref=f9e27]:
+          - paragraph [ref=f9e28]: Offices, homes, cottages and site cabins, designed to your brief, built in our Hyderabad factory and installed on your site, finished and ready to use.
+          - generic [ref=f9e29]:
+            - link "Get a quote" [ref=f9e30] [cursor=pointer]:
+              - /url: "#contact"
+            - link "Call +91 90008 00665" [ref=f9e31] [cursor=pointer]:
+              - /url: tel:+919000800665
+        - paragraph [ref=f9e32]: Since 2018. 1,359+ projects. 56+ cities. Starting at ₹2,500 per sq.ft.
+        - generic [ref=f9e33]:
+          - generic [ref=f9e34]: Design / build / install
+          - paragraph [ref=f9e37]: "One team from first drawing to handover: design, manufacturing, transport and installation."
+        - generic [ref=f9e38]: Structure / craft / time
+      - generic [ref=f9e40]:
+        - img "Prefab architecture" [ref=f9e41]
+        - generic [ref=f9e43]:
+          - generic [ref=f9e45]:
+            - img "Architectural detail one" [ref=f9e46]
+            - img "Architectural detail two" [ref=f9e47]
+          - generic [ref=f9e48]:
+            - generic [ref=f9e49]:
+              - paragraph [ref=f9e50]: Detail / 01
+              - paragraph [ref=f9e51]: Designed to last.
+            - generic [ref=f9e52]: "+01"
+        - generic [ref=f9e53]: Project / 01
+      - generic [ref=f9e54]:
+        - img "Prefab construction" [ref=f9e56]
+        - generic [ref=f9e58]: Field notes / 02
+        - generic [ref=f9e59]: Manufacture / Deliver / Install
+        - heading "Made off-site. Built on-site." [level=2] [ref=f9e60]:
+          - generic [ref=f9e61]: Made off-site.
+          - generic [ref=f9e62]: Built on-site.
+        - generic [ref=f9e63]: Precision / speed / permanence
+        - generic [ref=f9e64]: 02 — 06
+    - generic [ref=f9e66]:
+      - generic [ref=f9e67]:
+        - paragraph [ref=f9e68]: Client films / 03
+        - heading "Real clients. Real builds." [level=2] [ref=f9e70]:
+          - generic [ref=f9e71]: Real clients.
+          - generic [ref=f9e72]: Real builds.
+        - paragraph [ref=f9e73]: Short films from clients on how their space was planned, built and handed over.
+      - generic [ref=f9e74]:
+        - generic [ref=f9e75]:
+          - iframe [ref=f9e77]:
+            - generic [ref=f10e1]:
+              - generic "YouTube Video Player" [ref=f10e3]
+              - generic [ref=f10e5]:
+                - generic:
+                  - generic:
+                    - generic [ref=f10e6] [cursor=pointer]
+                    - button "Play video" [ref=f10e10] [cursor=pointer]
+                    - button "Hide player controls" [ref=f10e12] [cursor=pointer]
+                    - generic [ref=f10e14]:
+                      - generic [ref=f10e21]:
+                        - generic [ref=f10e22]:
+                          - link "Why Customers Trust Texo Prefab | A Seamless, Worry-Free Experience | Texo Prefab" [ref=f10e23] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=cul1LcpEFIs
+                          - link "Texo Prefab world" [ref=f10e24] [cursor=pointer]:
+                            - /url: /channel/UCBQ0Bk7Xww5GwNUclRUnRRA
+                        - generic [ref=f10e26]:
+                          - button [ref=f10e27] [cursor=pointer]
+                          - generic [ref=f10e29]:
+                            - generic: Texo Prefab world
+                            - generic: 706 subscribers
+                      - generic [ref=f10e30]:
+                        - button "Copy link" [ref=f10e33] [cursor=pointer]
+                        - link "Watch on YouTube" [ref=f10e44] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=cul1LcpEFIs
+                          - generic [ref=f10e45]: Watch on
+          - generic [ref=f9e78]: Film / 01
+        - button "Next testimonial" [ref=f9e89]: Next story
+    - generic [ref=f9e94]:
+      - generic [ref=f9e95]:
+        - generic [ref=f9e96]:
+          - paragraph [ref=f9e97]: The collection / 04
+          - heading "Built for different needs." [level=2] [ref=f9e99]:
+            - generic [ref=f9e100]: Built for
+            - generic [ref=f9e101]: different
+            - generic [ref=f9e102]: needs.
+        - generic [ref=f9e103]:
+          - paragraph [ref=f9e104]: "Eight collections, 23 products: from container homes and A-frame cabins to site offices, security cabins and pre-engineered buildings. Each one made to order and finished to your brief."
+          - paragraph [ref=f9e105]: 23 products / 08 categories
+      - generic [ref=f9e106]:
+        - link "Homes 01 Homes Container Homes / Prefab Farmhouses Explore collection" [ref=f9e107] [cursor=pointer]:
+          - /url: /products/homes
+          - generic [ref=f9e108]:
+            - img "Homes" [ref=f9e109]
+            - generic [ref=f9e111]: "01"
+          - generic [ref=f9e115]:
+            - heading "Homes" [level=3] [ref=f9e117]
+            - paragraph [ref=f9e118]: Container Homes / Prefab Farmhouses
+            - paragraph [ref=f9e119]: Explore collection
+        - link "Offices 02 Offices Container Offices / Prefab Site Offices / Marketing Offices Explore collection" [ref=f9e120] [cursor=pointer]:
+          - /url: /products/offices
+          - generic [ref=f9e121]:
+            - img "Offices" [ref=f9e122]
+            - generic [ref=f9e124]: "02"
+          - generic [ref=f9e128]:
+            - heading "Offices" [level=3] [ref=f9e130]
+            - paragraph [ref=f9e131]: Container Offices / Prefab Site Offices / Marketing Offices
+            - paragraph [ref=f9e132]: Explore collection
+        - link "Resorts & Getaways 03 Resorts & Getaways A-Frame Homes / Arc Pods / Prefab Wooden Homes / Smart Homes Explore collection" [ref=f9e133] [cursor=pointer]:
+          - /url: /products/resorts-getaways
+          - generic [ref=f9e134]:
+            - img "Resorts & Getaways" [ref=f9e135]
+            - generic [ref=f9e137]: "03"
+          - generic [ref=f9e141]:
+            - heading "Resorts & Getaways" [level=3] [ref=f9e143]
+            - paragraph [ref=f9e144]: A-Frame Homes / Arc Pods / Prefab Wooden Homes / Smart Homes
+            - paragraph [ref=f9e145]: Explore collection
+        - link "Worker Accommodation & Site Welfare 04 Worker Accommodation & Site Welfare Labour Accommodation / Bunk Houses / Toilet Cabins Explore collection" [ref=f9e146] [cursor=pointer]:
+          - /url: /products/worker-accommodation-site-welfare
+          - generic [ref=f9e147]:
+            - img "Worker Accommodation & Site Welfare" [ref=f9e148]
+            - generic [ref=f9e150]: "04"
+          - generic [ref=f9e154]:
+            - heading "Worker Accommodation & Site Welfare" [level=3] [ref=f9e156]
+            - paragraph [ref=f9e157]: Labour Accommodation / Bunk Houses / Toilet Cabins
+            - paragraph [ref=f9e158]: Explore collection
+        - link "Security & Gate Cabins 05 Security & Gate Cabins Security Cabins / Toll Booths / ATM Cabins Explore collection" [ref=f9e159] [cursor=pointer]:
+          - /url: /products/security-gate-cabins
+          - generic [ref=f9e160]:
+            - img "Security & Gate Cabins" [ref=f9e161]
+            - generic [ref=f9e163]: "05"
+          - generic [ref=f9e167]:
+            - heading "Security & Gate Cabins" [level=3] [ref=f9e169]
+            - paragraph [ref=f9e170]: Security Cabins / Toll Booths / ATM Cabins
+            - paragraph [ref=f9e171]: Explore collection
+        - link "Clinics, Schools & Public Cabins 06 Clinics, Schools & Public Cabins Clinics & Health Centres / Prefab Schools / Restaurant Cabins / Smoking Rooms Explore collection" [ref=f9e172] [cursor=pointer]:
+          - /url: /products/clinics-schools-public-cabins
+          - generic [ref=f9e173]:
+            - img "Clinics, Schools & Public Cabins" [ref=f9e174]
+            - generic [ref=f9e176]: "06"
+          - generic [ref=f9e180]:
+            - heading "Clinics, Schools & Public Cabins" [level=3] [ref=f9e182]
+            - paragraph [ref=f9e183]: Clinics & Health Centres / Prefab Schools / Restaurant Cabins / Smoking Rooms
+            - paragraph [ref=f9e184]: Explore collection
+        - link "Electrical, Control & Industrial Rooms 07 Electrical, Control & Industrial Rooms Electrical Rooms / Control Rooms / Solar Control Rooms Explore collection" [ref=f9e185] [cursor=pointer]:
+          - /url: /products/electrical-control-industrial-rooms
+          - generic [ref=f9e186]:
+            - img "Electrical, Control & Industrial Rooms" [ref=f9e187]
+            - generic [ref=f9e189]: "07"
+          - generic [ref=f9e193]:
+            - heading "Electrical, Control & Industrial Rooms" [level=3] [ref=f9e195]
+            - paragraph [ref=f9e196]: Electrical Rooms / Control Rooms / Solar Control Rooms
+            - paragraph [ref=f9e197]: Explore collection
+        - link "Pre-Engineered Buildings 08 Pre-Engineered Buildings Pre-Engineered Buildings Explore collection" [ref=f9e198] [cursor=pointer]:
+          - /url: /products/pre-engineered-buildings
+          - generic [ref=f9e199]:
+            - img "Pre-Engineered Buildings" [ref=f9e200]
+            - generic [ref=f9e202]: "08"
+          - generic [ref=f9e206]:
+            - heading "Pre-Engineered Buildings" [level=3] [ref=f9e208]
+            - paragraph [ref=f9e209]: Pre-Engineered Buildings
+            - paragraph [ref=f9e210]: Explore collection
+      - generic [ref=f9e211]:
+        - paragraph [ref=f9e212]: From a quiet retreat to a high-performance worksite, there is a better way to build.
+        - generic [ref=f9e213]:
+          - link "Not sure what you need? Get a quote" [ref=f9e214] [cursor=pointer]:
+            - /url: "#contact"
+          - link "Explore the full collection" [ref=f9e218] [cursor=pointer]:
+            - /url: /products
+    - generic [ref=f9e223]:
+      - generic [ref=f9e225]:
+        - paragraph [ref=f9e226]: Why Texo / 05
+        - heading "The case for better building." [level=2] [ref=f9e228]:
+          - generic [ref=f9e229]: The case
+          - generic [ref=f9e230]: for better
+          - generic [ref=f9e231]: building.
+        - paragraph [ref=f9e232]: Not just faster. A smarter way to make space, built around how you plan to use it.
+        - generic [ref=f9e233]:
+          - generic [ref=f9e234]: Scroll to explore
+          - generic [ref=f9e236]: 04 reasons
+      - generic [ref=f9e237]:
+        - generic [ref=f9e238]:
+          - article [ref=f9e239]:
+            - generic [ref=f9e240]:
+              - generic [ref=f9e241]: Why / 01
+              - heading "Rapid installation" [level=3] [ref=f9e244]
+              - generic [ref=f9e248]:
+                - generic [ref=f9e249]: "01"
+                - paragraph [ref=f9e250]: Built in our factory while your site is prepared, so you go from approval to handover in weeks, not months.
+              - paragraph [ref=f9e251]: Built off-site / finished on-site
+          - article [ref=f9e252]:
+            - generic [ref=f9e253]:
+              - generic [ref=f9e254]: Why / 02
+              - heading "Custom designs" [level=3] [ref=f9e257]
+              - generic [ref=f9e261]:
+                - generic [ref=f9e262]: "02"
+                - paragraph [ref=f9e263]: Our in-house design team shapes the layout, finishes, colours and interiors around how you work or live.
+              - paragraph [ref=f9e264]: Made to fit your brief
+          - article [ref=f9e265]:
+            - generic [ref=f9e266]:
+              - generic [ref=f9e267]: Why / 03
+              - heading "Plug & play" [level=3] [ref=f9e270]
+              - generic [ref=f9e274]:
+                - generic [ref=f9e275]: "03"
+                - paragraph [ref=f9e276]: Electrical, plumbing, and interiors are coordinated and ready when your space arrives.
+              - paragraph [ref=f9e277]: Ready from day one
+          - article [ref=f9e278]:
+            - generic [ref=f9e279]:
+              - generic [ref=f9e280]: Why / 04
+              - heading "Relocatable & scalable" [level=3] [ref=f9e283]
+              - generic [ref=f9e287]:
+                - generic [ref=f9e288]: "04"
+                - paragraph [ref=f9e289]: Expand, relocate, or reconfigure your structure as your needs grow and change.
+              - paragraph [ref=f9e290]: Designed for what is next
+        - generic [ref=f9e291]:
+          - generic [ref=f9e292]: Built around your needs
+          - link "See how we build" [ref=f9e293] [cursor=pointer]:
+            - /url: /#process
+    - region "From brief to handover." [ref=f9e297]:
+      - generic [ref=f9e299]:
+        - generic [ref=f9e300]:
+          - paragraph [ref=f9e301]: Our process / 06
+          - heading "From brief to handover." [level=2] [ref=f9e303]:
+            - generic [ref=f9e304]: From brief
+            - generic [ref=f9e305]: to handover.
+          - list [ref=f9e306]:
+            - listitem [ref=f9e307]:
+              - generic [ref=f9e308]: "1"
+              - button "Day 0 Inquiry Tell us what you need, where, and your budget. Our team maps your brief to your site." [ref=f9e311]:
+                - generic [ref=f9e312]: Day 0
+                - generic [ref=f9e313]: Inquiry
+                - generic [ref=f9e314]: Tell us what you need, where, and your budget. Our team maps your brief to your site.
+            - listitem [ref=f9e317]:
+              - generic [ref=f9e318]: "2"
+              - 'button "Day 1–3 Design & Customisation Our design team turns it into drawings: layout, finishes and colours, tailored to how you''ll use the space. You get drawings and a detailed quote within 48 hours, and approve both before production starts." [ref=f9e321]':
+                - generic [ref=f9e322]: Day 1–3
+                - generic [ref=f9e323]: Design & Customisation
+                - generic: "Our design team turns it into drawings: layout, finishes and colours, tailored to how you'll use the space. You get drawings and a detailed quote within 48 hours, and approve both before production starts."
+            - listitem [ref=f9e325]:
+              - generic [ref=f9e326]: "3"
+              - button "Day 4–14 Factory Manufacturing Your structure is built under quality control in our Hyderabad factory while your site stays clear. Factory time is typically about 10 days, depending on our production schedule." [ref=f9e329]:
+                - generic [ref=f9e330]: Day 4–14
+                - generic [ref=f9e331]: Factory Manufacturing
+                - generic: Your structure is built under quality control in our Hyderabad factory while your site stays clear. Factory time is typically about 10 days, depending on our production schedule.
+            - listitem [ref=f9e333]:
+              - generic [ref=f9e334]: "4"
+              - button "Day 15+ Dispatch & Installation We transport, install and hand over a finished, plug-and-play space, ready to use from day one." [ref=f9e336]:
+                - generic [ref=f9e337]: Day 15+
+                - generic [ref=f9e338]: Dispatch & Installation
+                - generic: We transport, install and hand over a finished, plug-and-play space, ready to use from day one.
+          - link "Start with step 1 Get a quote" [ref=f9e340] [cursor=pointer]:
+            - /url: "#contact"
+            - text: Start with step 1
+            - generic [aria-hidden] [ref=f9e341]: →
+            - text: Get a quote
+        - img "3D illustration of a modular building moving from design, to factory, to installation on your site" [ref=f9e342]:
+          - generic:
+            - generic [ref=f9e343]: Factory
+            - generic [ref=f9e347]: Your site
+    - generic [ref=f9e387]:
+      - generic [ref=f9e388]:
+        - generic [ref=f9e389]:
+          - paragraph [ref=f9e390]: Our portfolio / 07
+          - heading "Made to stay." [level=2] [ref=f9e392]:
+            - generic [ref=f9e393]: Made
+            - generic [ref=f9e394]: to stay.
+        - paragraph [ref=f9e395]: "Five spaces. Five different answers to the same question: what should a building make possible?"
+      - generic [ref=f9e396]:
+        - generic [ref=f9e397]:
+          - link "The Courtyard - Prefab residence 01 / 05 Hyderabad / 2024 Prefab residence The Courtyard Explore project" [ref=f9e398] [cursor=pointer]:
+            - /url: /inspiration-gallery
+            - img "The Courtyard - Prefab residence" [ref=f9e399]
+            - generic [ref=f9e401]:
+              - generic [ref=f9e402]: 01 / 05
+              - generic [ref=f9e403]: Hyderabad / 2024
+            - generic [ref=f9e404]:
+              - paragraph [ref=f9e406]: Prefab residence
+              - heading "The Courtyard" [level=3] [ref=f9e407]
+              - generic [ref=f9e408]: Explore project
+          - link "Desert Pod - Luxury retreat 02 / 05 Rajasthan / 2024 Luxury retreat Desert Pod Explore project" [ref=f9e412] [cursor=pointer]:
+            - /url: /inspiration-gallery
+            - img "Desert Pod - Luxury retreat" [ref=f9e413]
+            - generic [ref=f9e415]:
+              - generic [ref=f9e416]: 02 / 05
+              - generic [ref=f9e417]: Rajasthan / 2024
+            - generic [ref=f9e418]:
+              - paragraph [ref=f9e420]: Luxury retreat
+              - heading "Desert Pod" [level=3] [ref=f9e421]
+              - generic [ref=f9e422]: Explore project
+          - link "Field Office - Workplace system 03 / 05 Pune / 2023 Workplace system Field Office Explore project" [ref=f9e426] [cursor=pointer]:
+            - /url: /inspiration-gallery
+            - img "Field Office - Workplace system" [ref=f9e427]
+            - generic [ref=f9e429]:
+              - generic [ref=f9e430]: 03 / 05
+              - generic [ref=f9e431]: Pune / 2023
+            - generic [ref=f9e432]:
+              - paragraph [ref=f9e434]: Workplace system
+              - heading "Field Office" [level=3] [ref=f9e435]
+              - generic [ref=f9e436]: Explore project
+          - link "The Bunkhouse - Accommodation 04 / 05 Goa / 2023 Accommodation The Bunkhouse Explore project" [ref=f9e440] [cursor=pointer]:
+            - /url: /inspiration-gallery
+            - img "The Bunkhouse - Accommodation" [ref=f9e441]
+            - generic [ref=f9e443]:
+              - generic [ref=f9e444]: 04 / 05
+              - generic [ref=f9e445]: Goa / 2023
+            - generic [ref=f9e446]:
+              - paragraph [ref=f9e448]: Accommodation
+              - heading "The Bunkhouse" [level=3] [ref=f9e449]
+              - generic [ref=f9e450]: Explore project
+          - link "The Workshop - Flexible space 05 / 05 Bengaluru / 2022 Flexible space The Workshop Explore project" [ref=f9e454] [cursor=pointer]:
+            - /url: /inspiration-gallery
+            - img "The Workshop - Flexible space" [ref=f9e455]
+            - generic [ref=f9e457]:
+              - generic [ref=f9e458]: 05 / 05
+              - generic [ref=f9e459]: Bengaluru / 2022
+            - generic [ref=f9e460]:
+              - paragraph [ref=f9e462]: Flexible space
+              - heading "The Workshop" [level=3] [ref=f9e463]
+              - generic [ref=f9e464]: Explore project
+        - generic:
+          - button "Scroll projects left" [ref=f9e468]
+          - button "Scroll projects right" [ref=f9e471]
+      - generic [ref=f9e474]:
+        - generic [ref=f9e475]: Scroll to explore
+        - link "View all projects ↗" [ref=f9e476] [cursor=pointer]:
+          - /url: /inspiration-gallery
+    - generic [ref=f9e478]:
+      - generic [ref=f9e479]:
+        - paragraph [ref=f9e480]: Trusted by / 08
+        - heading "Built with people who build seriously." [level=2] [ref=f9e483]:
+          - generic [ref=f9e484]: Built with people
+          - generic [ref=f9e485]: who build seriously.
+        - paragraph [ref=f9e486]: From developers and contractors to businesses and institutions, our spaces are built around real requirements.
+      - generic [ref=f9e487]:
+        - generic [ref=f9e490]:
+          - link "L&T Construction, start a conversation" [ref=f9e491] [cursor=pointer]:
+            - /url: "#contact"
+            - img "L&T Construction"
+            - generic [ref=f9e492]: Partner / 01
+          - link "Pragati, start a conversation" [ref=f9e493] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Pragati"
+            - generic [ref=f9e494]: Partner / 02
+          - link "Aliens Group, start a conversation" [ref=f9e495] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Aliens Group"
+            - generic [ref=f9e496]: Partner / 03
+          - link "Amara Raja, start a conversation" [ref=f9e497] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Amara Raja"
+            - generic [ref=f9e498]: Partner / 04
+          - link "GMR, start a conversation" [ref=f9e499] [cursor=pointer]:
+            - /url: "#contact"
+            - img "GMR"
+            - generic [ref=f9e500]: Partner / 05
+          - link "Hallmark, start a conversation" [ref=f9e501] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Hallmark"
+            - generic [ref=f9e502]: Partner / 06
+          - link "My Home Group, start a conversation" [ref=f9e503] [cursor=pointer]:
+            - /url: "#contact"
+            - img "My Home Group"
+            - generic [ref=f9e504]: Partner / 07
+          - link "L&T Construction, start a conversation" [ref=f9e505] [cursor=pointer]:
+            - /url: "#contact"
+            - img "L&T Construction"
+            - generic [ref=f9e506]: Partner / 01
+          - link "Pragati, start a conversation" [ref=f9e507] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Pragati"
+            - generic [ref=f9e508]: Partner / 02
+          - link "Aliens Group, start a conversation" [ref=f9e509] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Aliens Group"
+            - generic [ref=f9e510]: Partner / 03
+          - link "Amara Raja, start a conversation" [ref=f9e511] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Amara Raja"
+            - generic [ref=f9e512]: Partner / 04
+          - link "GMR, start a conversation" [ref=f9e513] [cursor=pointer]:
+            - /url: "#contact"
+            - img "GMR"
+            - generic [ref=f9e514]: Partner / 05
+          - link "Hallmark, start a conversation" [ref=f9e515] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Hallmark"
+            - generic [ref=f9e516]: Partner / 06
+          - link "My Home Group, start a conversation" [ref=f9e517] [cursor=pointer]:
+            - /url: "#contact"
+            - img "My Home Group"
+            - generic [ref=f9e518]: Partner / 07
+        - generic [ref=f9e521]:
+          - link "360 Life, start a conversation" [ref=f9e522] [cursor=pointer]:
+            - /url: "#contact"
+            - img "360 Life"
+            - generic [ref=f9e523]: Partner / 01
+          - link "Muppa, start a conversation" [ref=f9e524] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Muppa"
+            - generic [ref=f9e525]: Partner / 02
+          - link "General Electric, start a conversation" [ref=f9e526] [cursor=pointer]:
+            - /url: "#contact"
+            - img "General Electric"
+            - generic [ref=f9e527]: Partner / 03
+          - link "Jyothi Construction Company, start a conversation" [ref=f9e528] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Jyothi Construction Company"
+            - generic [ref=f9e529]: Partner / 04
+          - link "Kalyani Developers, start a conversation" [ref=f9e530] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Kalyani Developers"
+            - generic [ref=f9e531]: Partner / 05
+          - link "Tropical Side, start a conversation" [ref=f9e532] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Tropical Side"
+            - generic [ref=f9e533]: Partner / 06
+          - link "Keystone Infra, start a conversation" [ref=f9e534] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Keystone Infra"
+            - generic [ref=f9e535]: Partner / 07
+          - link "360 Life, start a conversation" [ref=f9e536] [cursor=pointer]:
+            - /url: "#contact"
+            - img "360 Life"
+            - generic [ref=f9e537]: Partner / 01
+          - link "Muppa, start a conversation" [ref=f9e538] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Muppa"
+            - generic [ref=f9e539]: Partner / 02
+          - link "General Electric, start a conversation" [ref=f9e540] [cursor=pointer]:
+            - /url: "#contact"
+            - img "General Electric"
+            - generic [ref=f9e541]: Partner / 03
+          - link "Jyothi Construction Company, start a conversation" [ref=f9e542] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Jyothi Construction Company"
+            - generic [ref=f9e543]: Partner / 04
+          - link "Kalyani Developers, start a conversation" [ref=f9e544] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Kalyani Developers"
+            - generic [ref=f9e545]: Partner / 05
+          - link "Tropical Side, start a conversation" [ref=f9e546] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Tropical Side"
+            - generic [ref=f9e547]: Partner / 06
+          - link "Keystone Infra, start a conversation" [ref=f9e548] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Keystone Infra"
+            - generic [ref=f9e549]: Partner / 07
+        - generic [ref=f9e552]:
+          - link "Tata Projects, start a conversation" [ref=f9e553] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Tata Projects"
+            - generic [ref=f9e554]: Partner / 01
+          - link "Simply Fresh, start a conversation" [ref=f9e555] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Simply Fresh"
+            - generic [ref=f9e556]: Partner / 02
+          - link "Shree Cement, start a conversation" [ref=f9e557] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Shree Cement"
+            - generic [ref=f9e558]: Partner / 03
+          - link "Prestige Group, start a conversation" [ref=f9e559] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Prestige Group"
+            - generic [ref=f9e560]: Partner / 04
+          - link "Myron Homes, start a conversation" [ref=f9e561] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Myron Homes"
+            - generic [ref=f9e562]: Partner / 05
+          - link "Microsoft, start a conversation" [ref=f9e563] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Microsoft"
+            - generic [ref=f9e564]: Partner / 06
+          - link "MSN Realty, start a conversation" [ref=f9e565] [cursor=pointer]:
+            - /url: "#contact"
+            - img "MSN Realty"
+            - generic [ref=f9e566]: Partner / 07
+          - link "Tata Projects, start a conversation" [ref=f9e567] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Tata Projects"
+            - generic [ref=f9e568]: Partner / 01
+          - link "Simply Fresh, start a conversation" [ref=f9e569] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Simply Fresh"
+            - generic [ref=f9e570]: Partner / 02
+          - link "Shree Cement, start a conversation" [ref=f9e571] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Shree Cement"
+            - generic [ref=f9e572]: Partner / 03
+          - link "Prestige Group, start a conversation" [ref=f9e573] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Prestige Group"
+            - generic [ref=f9e574]: Partner / 04
+          - link "Myron Homes, start a conversation" [ref=f9e575] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Myron Homes"
+            - generic [ref=f9e576]: Partner / 05
+          - link "Microsoft, start a conversation" [ref=f9e577] [cursor=pointer]:
+            - /url: "#contact"
+            - img "Microsoft"
+            - generic [ref=f9e578]: Partner / 06
+          - link "MSN Realty, start a conversation" [ref=f9e579] [cursor=pointer]:
+            - /url: "#contact"
+            - img "MSN Realty"
+            - generic [ref=f9e580]: Partner / 07
+      - generic [ref=f9e581]:
+        - generic [ref=f9e582]:
+          - term [ref=f9e583]:
+            - text: Years in prefab
+            - generic [ref=f9e584]: Team since 2016, Texo since 2018
+          - definition [ref=f9e585]: "0"
+        - generic [ref=f9e586]:
+          - term [ref=f9e587]: Projects delivered
+          - definition [ref=f9e588]: 0+
+        - generic [ref=f9e589]:
+          - term [ref=f9e590]: Cities
+          - definition [ref=f9e591]: 0+
+        - generic [ref=f9e592]:
+          - term [ref=f9e593]: Starting price per sq.ft
+          - definition [ref=f9e594]: ₹0
+    - contentinfo [ref=f9e595]:
+      - region "Tell us what you want to build." [ref=f9e596]:
+        - generic [ref=f9e599]:
+          - generic [ref=f9e600]:
+            - link "TEXO Prefab World home" [ref=f9e601] [cursor=pointer]:
+              - /url: /
+              - img "TEXO Prefab World" [ref=f9e602]
+            - generic [ref=f9e603]: Start a project
+          - generic [ref=f9e605]:
+            - generic [ref=f9e606]:
+              - paragraph [ref=f9e607]: Contact / 10
+              - heading "Tell us what you want to build." [level=2] [ref=f9e609]: Tell us whatyou want to build.
+              - paragraph [ref=f9e610]: Share your requirement and site location. Our team will call you back with next steps and an estimate.
+              - link "Let's talk" [ref=f9e611] [cursor=pointer]:
+                - /url: mailto:info@texoprefab.com
+            - generic [ref=f9e615]:
+              - generic [ref=f9e616]:
+                - generic [ref=f9e617]:
+                  - generic [ref=f9e618]:
+                    - generic [ref=f9e619]: Sales
+                    - generic [ref=f9e620]:
+                      - link "+91 90008 00665" [ref=f9e621] [cursor=pointer]:
+                        - /url: tel:+919000800665
+                      - link "info@texoprefab.com" [ref=f9e625] [cursor=pointer]:
+                        - /url: mailto:info@texoprefab.com
+                  - generic [ref=f9e630]:
+                    - generic [ref=f9e631]: General
+                    - generic [ref=f9e632]:
+                      - link "+91 81858 92514" [ref=f9e633] [cursor=pointer]:
+                        - /url: tel:+918185892514
+                      - link "sales@texoprefab.com" [ref=f9e637] [cursor=pointer]:
+                        - /url: mailto:sales@texoprefab.com
+                  - paragraph [ref=f9e642]:
+                    - generic [ref=f9e643]: Hours
+                    - generic [ref=f9e644]: Mon–Sat, 9:00 AM – 6:30 PM
+                - link "Office Plot no 1, Venkateshwara Colony, IDA Jeedimetla, Apurupa Colony, Jeedimetla, Hyderabad, Telangana 500055 India View on map" [ref=f9e648] [cursor=pointer]:
+                  - /url: https://maps.app.goo.gl/qNSyNS4xH7eMCv2z9
+                  - generic [ref=f9e652]:
+                    - generic [ref=f9e653]: Office
+                    - text: Plot no 1, Venkateshwara Colony, IDA Jeedimetla, Apurupa Colony, Jeedimetla, Hyderabad, Telangana 500055India
+                    - generic [ref=f9e654]: View on map
+              - generic [ref=f9e659]:
+                - generic [ref=f9e660]:
+                  - paragraph [ref=f9e661]: Get a quote
+                  - paragraph [ref=f9e662]: Takes under a minute.
+                - generic [ref=f9e663]:
+                  - generic [ref=f9e664]:
+                    - text: Your name *
+                    - textbox "Your name *" [ref=f9e665]:
+                      - /placeholder: Full name
+                  - generic [ref=f9e666]:
+                    - text: Your phone *
+                    - textbox "Your phone *" [ref=f9e667]:
+                      - /placeholder: 10-digit mobile number
+                  - generic [ref=f9e668]:
+                    - text: Your email (optional)
+                    - textbox "Your email (optional)" [ref=f9e669]:
+                      - /placeholder: name@company.com
+                  - generic [ref=f9e670]:
+                    - text: What do you want to build? *
+                    - combobox "What do you want to build? *" [ref=f9e672] [cursor=pointer]:
+                      - option "Choose one" [disabled] [selected]
+                      - option "Site office"
+                      - option "Portable cabin / porta cabin"
+                      - option "Prefab house or cottage"
+                      - option "Wooden series (A-frame, pod)"
+                      - option "Security cabin / toll booth"
+                      - option "Specialised structure (clinic, restaurant, electrical room)"
+                      - option "PUF insulated cabin"
+                      - option "Other"
+                  - generic [ref=f9e673]:
+                    - text: Project location (city) *
+                    - textbox "Project location (city) *" [ref=f9e674]:
+                      - /placeholder: e.g. Hyderabad
+                  - generic [ref=f9e675]:
+                    - text: Approx. size (sq.ft)
+                    - textbox "Approx. size (sq.ft)" [ref=f9e676]:
+                      - /placeholder: e.g. 400
+                  - generic [ref=f9e677]:
+                    - text: Anything else?
+                    - textbox "Anything else?" [ref=f9e678]:
+                      - /placeholder: Timeline, budget, special requirements…
+                - generic [ref=f9e679]:
+                  - button "Get my quote" [ref=f9e680]
+                  - paragraph [ref=f9e683]: We'll only use your details to respond to this enquiry.
+      - region "Site links" [ref=f9e684]:
+        - generic [ref=f9e685]:
+          - generic [ref=f9e687]:
+            - generic [ref=f9e688]:
+              - link "TEXO Prefab World home" [ref=f9e689] [cursor=pointer]:
+                - /url: /
+                - img "TEXO Prefab World" [ref=f9e690]
+              - paragraph [ref=f9e691]: Premium prefab and modular buildings, designed and manufactured in Hyderabad since 2018.
+              - generic [ref=f9e692]:
+                - generic [ref=f9e693]: Follow
+                - list [ref=f9e694]:
+                  - listitem [ref=f9e695]:
+                    - link "Instagram" [ref=f9e696] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f9e701]:
+                    - link "Facebook" [ref=f9e702] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f9e705]:
+                    - link "YouTube" [ref=f9e706] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f9e709]:
+              - navigation "Products" [ref=f9e710]:
+                - paragraph [ref=f9e711]: Products
+                - list [ref=f9e713]:
+                  - listitem [ref=f9e714]:
+                    - link "Homes" [ref=f9e715] [cursor=pointer]:
+                      - /url: /products/homes
+                  - listitem [ref=f9e716]:
+                    - link "Offices" [ref=f9e717] [cursor=pointer]:
+                      - /url: /products/offices
+                  - listitem [ref=f9e718]:
+                    - link "Resorts & Getaways" [ref=f9e719] [cursor=pointer]:
+                      - /url: /products/resorts-getaways
+                  - listitem [ref=f9e720]:
+                    - link "Worker Accommodation & Site Welfare" [ref=f9e721] [cursor=pointer]:
+                      - /url: /products/worker-accommodation-site-welfare
+                  - listitem [ref=f9e722]:
+                    - link "Security & Gate Cabins" [ref=f9e723] [cursor=pointer]:
+                      - /url: /products/security-gate-cabins
+                  - listitem [ref=f9e724]:
+                    - link "Clinics, Schools & Public Cabins" [ref=f9e725] [cursor=pointer]:
+                      - /url: /products/clinics-schools-public-cabins
+                  - listitem [ref=f9e726]:
+                    - link "Electrical, Control & Industrial Rooms" [ref=f9e727] [cursor=pointer]:
+                      - /url: /products/electrical-control-industrial-rooms
+                  - listitem [ref=f9e728]:
+                    - link "Pre-Engineered Buildings" [ref=f9e729] [cursor=pointer]:
+                      - /url: /products/pre-engineered-buildings
+              - navigation "Company" [ref=f9e730]:
+                - paragraph [ref=f9e731]: Company
+                - list [ref=f9e733]:
+                  - listitem [ref=f9e734]:
+                    - link "About Us" [ref=f9e735] [cursor=pointer]:
+                      - /url: /about-us
+                  - listitem [ref=f9e736]:
+                    - link "Projects" [ref=f9e737] [cursor=pointer]:
+                      - /url: /inspiration-gallery
+                  - listitem [ref=f9e738]:
+                    - link "Blogs" [ref=f9e739] [cursor=pointer]:
+                      - /url: /blogs
+                  - listitem [ref=f9e740]:
+                    - link "Careers" [ref=f9e741] [cursor=pointer]:
+                      - /url: /career
+                  - listitem [ref=f9e742]:
+                    - link "Contact" [ref=f9e743] [cursor=pointer]:
+                      - /url: /contact-us
+              - generic [ref=f9e744]:
+                - paragraph [ref=f9e745]: Contact
+                - list [ref=f9e747]:
+                  - listitem [ref=f9e748]:
+                    - link "+91 90008 00665" [ref=f9e749] [cursor=pointer]:
+                      - /url: tel:+919000800665
+                  - listitem [ref=f9e750]:
+                    - link "sales@texoprefab.com" [ref=f9e751] [cursor=pointer]:
+                      - /url: mailto:sales@texoprefab.com
+                  - listitem [ref=f9e752]:
+                    - link "Jeedimetla, Hyderabad" [ref=f9e753] [cursor=pointer]:
+                      - /url: https://maps.app.goo.gl/qNSyNS4xH7eMCv2z9
+          - generic [ref=f9e754]:
+            - generic [ref=f9e755]: © 2026 TEXO PREFAB WORLD. All rights reserved.
+            - navigation "Legal" [ref=f9e756]:
+              - link "Terms Of Service" [ref=f9e757] [cursor=pointer]:
+                - /url: /terms-of-use
+              - link "Privacy Policy" [ref=f9e758] [cursor=pointer]:
+                - /url: /privacy-policy
+  - button "Open Next.js Dev Tools" [ref=f9e764] [cursor=pointer]
+  - alert [ref=f9e768]
